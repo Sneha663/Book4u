@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Book Heaven</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#book-festival">Book Festival</a></li>
+                    <li><a href="#freedom-sale">Freedom Sale</a></li>
+                    <li><a href="#about-us">About Us</a></li>
+                    <li><a href="#contact-us">Contact Us</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search books...">
+                </div>
+                <div class="cart-icon" id="cart-btn">
+                    🛒 Cart (<span id="cart-count">0</span>)
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="home" class="hero">
+            <h2>Find Your Next Adventure</h2>
+            <p>Browse our collection of hand-picked titles.</p>
+        </section>
+
+        <section id="freedom-sale" class="sale-section">
+            <h2 class="section-title">Freedom Sale - Up to 30% OFF!</h2>
+            <div id="sale-book-list" class="book-grid">
+                <!-- Sale books will be injected here -->
+            </div>
+        </section>
+
+        <section id="book-festival" class="festival-section">
+            <h2 class="section-title">Book Festival - Up to 30% OFF!</h2>
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="fiction">Fiction</button>
+                <button class="filter-btn" data-category="non-fiction">Non-Fiction</button>
+                <button class="filter-btn" data-category="regional">Regional Language</button>
+                <button class="filter-btn" data-category="poetry">Poetry</button>
+                <button class="filter-btn" data-category="story">Story</button>
+                <button class="filter-btn" data-category="edu">EDU</button>
+            </div>
+            <div id="festival-book-list" class="book-grid">
+                <!-- Festival books will be injected here -->
+            </div>
+        </section>
+
+        <section id="about-us" class="info-section">
+            <h2 class="section-title">About Us</h2>
+            <p>Welcome to Book Heaven, your number one source for all things books. We're dedicated to giving you the very best of literature, with a focus on quality, variety, and affordability.</p>
+            <p>Founded in 2024, Book Heaven has come a long way from its beginnings. When we first started out, our passion for "books for everyone" drove us to do tons of research so that Book4U can offer you the world's most diverse collection. We now serve customers all over the world, and are thrilled that we're able to turn our passion into our own website.</p>
+        </section>
+
+        <section id="contact-us" class="info-section">
+            <h2 class="section-title">Contact Us</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items">
+                <!-- Cart items will be injected here -->
+            </div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cart-total-price">0.00</span></strong>
+            </div>
+            <button id="checkout-btn" class="btn-primary">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-login">&times;</span>
+            <h2>Login to Book Heaven</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
